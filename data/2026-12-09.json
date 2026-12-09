@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-09",
+  "crawled_at": "2026-12-09T22:05:36+09:00",
+  "items": [
+    {
+      "group": "kr",
+      "name": "코스피",
+      "symbol": "^KS11",
+      "close": 5260.88,
+      "change_pct": -1.27,
+      "as_of": "2026-12-09"
+    },
+    {
+      "group": "kr",
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "close": 724.63,
+      "change_pct": -0.67,
+      "as_of": "2026-12-09"
+    },
+    {
+      "group": "us",
+      "name": "나스닥",
+      "symbol": "^IXIC",
+      "close": 24026.11,
+      "change_pct": 0.84,
+      "as_of": "2026-12-08"
+    },
+    {
+      "group": "us",
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "close": 7257.08,
+      "change_pct": 0.48,
+      "as_of": "2026-12-08"
+    },
+    {
+      "group": "fx",
+      "name": "원/달러",
+      "symbol": "KRW=X",
+      "close": 1319.39,
+      "change_pct": 0.59,
+      "as_of": "2026-12-09"
+    },
+    {
+      "group": "fx",
+      "name": "금",
+      "symbol": "GC=F",
+      "close": 3801.5,
+      "change_pct": 0.12,
+      "as_of": "2026-12-09"
+    }
+  ]
+}
